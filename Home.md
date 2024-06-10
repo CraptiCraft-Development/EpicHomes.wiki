@@ -6,7 +6,7 @@ Thank you for looking at EpicHomes Please feel free to browse this wiki and lear
 [Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Player-Commands)
 
 ### Admin/Console Commands
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Admin-&-Console-Commands)
+[Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Admin-Console-Commands)
 
 ### Permissions
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Permissions)
