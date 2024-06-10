@@ -9,7 +9,7 @@ Thank you for looking at EpicHomes Please feel free to browse this wiki and lear
 [Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Admin-Console-Commands)
 
 ### Permissions
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Permissions)
+[Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Permissions)
 
 ### Placeholders
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Placeholders)
