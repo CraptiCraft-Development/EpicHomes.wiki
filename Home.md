@@ -15,7 +15,7 @@ Thank you for looking at EpicHomes Please feel free to browse this wiki and lear
 [Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Placeholders)
 
 ### Config.yml
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Config.yml)
+[Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Config.yml)
 
 ### Messages.yml
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Messages.yml)
