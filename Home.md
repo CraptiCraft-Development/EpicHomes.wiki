@@ -24,4 +24,4 @@ Thank you for looking at EpicHomes Please feel free to browse this wiki and lear
 [Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/API)
 
 ### Credits/Legal
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Credits-&-Legal)
+[Click Here](https://github.com/CraptiCraft-Development/EpicHomes/wiki/Credits-&-Legal)
