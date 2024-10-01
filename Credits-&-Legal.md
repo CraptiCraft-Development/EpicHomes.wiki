@@ -6,10 +6,10 @@ By downloading and using EpicHomes you agree to the following Terms of Service:
 CraptiCraft Development
 CraptiCraft License Agreement  is a legal agreement between Loving11ish's team and yourself for the use of any CraptiCraft developed plugins or software. By downloading, installing, or using the Software, you agree to be bound by the terms of this Agreement.
 
-- 1. Grant of License
+* 1. Grant of License
 The Licensor grants the User a non-exclusive, non-transferable, limited license to install and use the Software for personal, non-commercial use in accordance with the terms of this Agreement.
 
-- 2. Ownership
+* 2. Ownership
 The Software is licensed, not sold. The Licensor retains all rights, title, and interest in and to the Software, including all intellectual property rights therein.
 
 * 3. Permitted Use
@@ -19,10 +19,10 @@ The User may make one copy of the Software for backup or archival purposes.
 * 4. Restrictions
 The User shall not:
 
-- Modify, decompile, reverse engineer, or disassemble the Software.
-- Distribute, sell, rent, lease, or sublicense the Software to third parties.
-- Remove or alter any proprietary notices or labels on the Software.
-- Use the Software for any unlawful purpose or in violation of any applicable law or regulation.
+`Modify, decompile, reverse engineer, or disassemble the Software.`
+`Distribute, sell, rent, lease, or sublicense the Software to third parties.`
+`Remove or alter any proprietary notices or labels on the Software.`
+`Use the Software for any unlawful purpose or in violation of any applicable law or regulation.`
 
 * 5. Updates and Support
 The Licensor may, at its sole discretion, provide updates or support for the Software. Any updates provided by the Licensor shall be subject to the terms of this Agreement.
