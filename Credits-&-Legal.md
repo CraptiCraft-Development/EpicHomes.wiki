@@ -19,10 +19,10 @@ The User may make one copy of the Software for backup or archival purposes.
 * 4. Restrictions
 The User shall not:
 
-* > Modify, decompile, reverse engineer, or disassemble the Software.
-* > Distribute, sell, rent, lease, or sublicense the Software to third parties.
-* > Remove or alter any proprietary notices or labels on the Software.
-* > Use the Software for any unlawful purpose or in violation of any applicable law or regulation.
+> * > Modify, decompile, reverse engineer, or disassemble the Software.
+> * > Distribute, sell, rent, lease, or sublicense the Software to third parties.
+> * > Remove or alter any proprietary notices or labels on the Software.
+> * > Use the Software for any unlawful purpose or in violation of any applicable law or regulation.
 
 * 5. Updates and Support
 The Licensor may, at its sole discretion, provide updates or support for the Software. Any updates provided by the Licensor shall be subject to the terms of this Agreement.
